@@ -1,0 +1,17 @@
+{
+  "name": "mob-deep-links-universal-app-links",
+  "displayName": "Configuring iOS Universal Links and Android App Links Reliably (Cấu hình iOS Universal Links và Android App Links Ổn định)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-deep-links-universal-app-links",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Configuring iOS Universal Links and Android App Links Reliably | Cấu hình iOS Universal Links và Android App Links Ổn định - Thiết lập và xử lý sự cố iOS Universal Links",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-deep-links-universal-app-links (Cấu hình iOS Universal Links và Android App Links Ổn định) to my current task",
+    "Validate inputs and checklist for mob-deep-links-universal-app-links"
+  ]
+}
